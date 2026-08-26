@@ -22,4 +22,4 @@ inventory_db
 barang.id_kategori -> kategori.id_kategori
 
 ## Author
-Farel Vahlevi
+Nora
